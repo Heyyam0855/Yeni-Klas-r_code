@@ -35,6 +35,9 @@ No external dependencies are required for basic functionality.
 # Clone the repository
 git clone https://github.com/Heyyam0855/Yeni-Klas-r_code.git
 cd Yeni-Klas-r_code
+
+# Optional: Install in development mode
+pip install -e .
 ```
 
 ## Usage

@@ -3,8 +3,6 @@ Klasör Code - A simple folder management utility
 This module provides functionality for folder operations
 """
 
-import os
-import shutil
 from pathlib import Path
 from typing import List, Optional
 
