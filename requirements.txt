@@ -1,0 +1,2 @@
+# No external dependencies required for basic functionality
+# Development dependencies can be added as needed
